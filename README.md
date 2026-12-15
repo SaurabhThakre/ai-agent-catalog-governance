@@ -152,3 +152,9 @@ Update the file key and flow node IDs in `assets/app.js` when replacing the prot
 ---
 
 **Author:** [Saurabh Thakre](https://github.com/SaurabhThakre). All inventory counts, people, agents, and operational outcomes shown in the demo are illustrative sample data.
+
+## Professional portfolio
+
+**Case study author:** [Saurabh Thakre](https://github.com/SaurabhThakre) | MBA, IIM Bangalore (2025–2027) | Product Management, AI and Enterprise Data Products
+
+[Personal portfolio](https://saurabhthakre.github.io/) · [LinkedIn](https://www.linkedin.com/in/saurabhthakre165/)
